@@ -38,3 +38,16 @@ Jumping / Physics
 Menus
 * [1](http://pico-8.wikia.com/wiki/Menuitem)
 * [2](https://github.com/anthonyec/pico-8/blob/master/menus.p8)
+
+Misc
+* [Randomness](​http://pico-8.wikia.com/wiki/Random_tips)
+* [Multiple states](http://pico-8.wikia.com/wiki/Multiple_States_System)
+* [Mouse control](http://www.lexaloffle.com/bbs/?tid=3549)
+* [JS Keyboard Adapter](https://github.com/dppc/p8keyboard.js)
+* [Arrays & Tables](http://blog.headchant.com/arrays-in-pico-8/)
+* [Print Text](https://github.com/clowerweb/Lib-Pico8/blob/master/print.lua)
+* [Timer](https://github.com/clowerweb/Lib-Pico8/blob/master/timers.lua)
+
+Add
+* Draw & Move Rectangle / Circle etc.
+* Sound & Music Include
