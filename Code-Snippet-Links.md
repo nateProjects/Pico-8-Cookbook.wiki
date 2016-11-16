@@ -22,8 +22,8 @@ Collision
 * [1](http://www.lexaloffle.com/bbs/?tid=27803)
 * [2](http://www.lexaloffle.com/bbs/?tid=27572)
 * [3](http://www.lexaloffle.com/bbs/?tid=2334)
-* [4](http://www.lexaloffle.com/bbs/?tid=3842
-* [5](see - http://www.lexaloffle.com/bbs/?tid=3510)
+* [4](http://www.lexaloffle.com/bbs/?tid=3842)
+* [5](http://www.lexaloffle.com/bbs/?tid=3510)
 * [6](https://github.com/clowerweb/Lib-Pico8/blob/master/collisions.lua)
 * [7](https://github.com/anthonyec/pico-8/blob/master/collision.p8)
 * [8](https://github.com/mattperrin/pico-8/blob/master/carts/collision.p8)
