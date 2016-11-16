@@ -1,0 +1,40 @@
+​
+[Display Sprite](http://pico-8.wikia.com/wiki/Spr)
+* [Move Sprite](https://gist.github.com/shaneriley/cae98eac6136e7293b28)
+
+Animate Sprite
+* [Video Example](https://www.youtube.com/watch?v=OM7Xa7Dqlpg)
+* [Reddit Example](https://www.reddit.com/r/pico8/comments/487pw2/whats_the_simpleproper_way_to_cycle_through_a/)
+* [BBS Example](http://www.lexaloffle.com/bbs/?tid=3115&autoplay=1#pp)
+* [Github Example](https://github.com/clowerweb/Lib-Pico8/blob/master/animation.lua)
+
+Scale / Rotate Sprite
+* [1](http://www.lexaloffle.com/bbs/?tid=4039)
+* [2](http://www.lexaloffle.com/bbs/?tid=3401)
+* [3](http://www.lexaloffle.com/bbs/?tid=2059)
+
+Map-Related
+* [1](http://pico-8.wikia.com/wiki/Map)
+* [Flip](http://www.lexaloffle.com/bbs/?tid=3681)
+* [Multiple Levels](http://www.lexaloffle.com/bbs/?tid=2901)
+
+Collision
+* [1](http://www.lexaloffle.com/bbs/?tid=27803)
+* [2](http://www.lexaloffle.com/bbs/?tid=27572)
+* [3](http://www.lexaloffle.com/bbs/?tid=2334)
+* [4](http://www.lexaloffle.com/bbs/?tid=3842
+* [5](see - http://www.lexaloffle.com/bbs/?tid=3510)
+* [6](https://github.com/clowerweb/Lib-Pico8/blob/master/collisions.lua)
+* [7](https://github.com/anthonyec/pico-8/blob/master/collision.p8)
+* [8](https://github.com/mattperrin/pico-8/blob/master/carts/collision.p8)
+* [9](https://github.com/mattperrin/pico-8/blob/master/carts/collision2.p8)
+* [10](https://github.com/cauli/PicoBox/blob/master/collisions.p8)
+
+Jumping / Physics
+* [1](http://www.lexaloffle.com/bbs/?tid=3981)
+* [2](http://www.lexaloffle.com/bbs/?tid=3998)
+* [3](https://www.reddit.com/r/pico8/comments/4w6jwk/any_good_resources_for_2d_game_physics/)
+
+Menus
+* [1](http://pico-8.wikia.com/wiki/Menuitem)
+* [2](https://github.com/anthonyec/pico-8/blob/master/menus.p8)
