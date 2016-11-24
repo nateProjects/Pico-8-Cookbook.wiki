@@ -45,7 +45,7 @@ Misc
 * [Print Text](https://github.com/clowerweb/Lib-Pico8/blob/master/print.lua)
 * [Timer](https://github.com/clowerweb/Lib-Pico8/blob/master/timers.lua)
 
-Sprite Sheets (see [Reddit Spritesheets])(https://www.reddit.com/r/pico8/comments/3jhmni/spritesheets_and_tools_for_the_pico8_palette/)
+Sprite Sheets (see [Reddit Spritesheets](https://www.reddit.com/r/pico8/comments/3jhmni/spritesheets_and_tools_for_the_pico8_palette/))
 * [100 famous characters by Johan Vinet](https://twitter.com/johanvinet/status/635814153601597441)
 * [Pokemon 1-48 by Wase Qazi](https://twitter.com/WaseQazi/status/636021323756662784)
 * [Marvel vs Capcom by J Boyfriend](https://twitter.com/jznboyfriend/status/639308941042696194)
