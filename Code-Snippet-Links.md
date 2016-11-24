@@ -1,7 +1,4 @@
 ​
-[Display Sprite](http://pico-8.wikia.com/wiki/Spr)
-* [Move Sprite](https://gist.github.com/shaneriley/cae98eac6136e7293b28)
-
 Animate Sprite
 * [Video Example](https://www.youtube.com/watch?v=OM7Xa7Dqlpg)
 * [Reddit Example](https://www.reddit.com/r/pico8/comments/487pw2/whats_the_simpleproper_way_to_cycle_through_a/)
