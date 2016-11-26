@@ -30,6 +30,7 @@ Jumping / Physics
 Menus
 * [1](http://pico-8.wikia.com/wiki/Menuitem)
 * [2](https://github.com/anthonyec/pico-8/blob/master/menus.p8)
+* [Multiple States](http://pico-8.wikia.com/wiki/Multiple_States_System)
 
 Misc
 * [Multiple states](http://pico-8.wikia.com/wiki/Multiple_States_System)
