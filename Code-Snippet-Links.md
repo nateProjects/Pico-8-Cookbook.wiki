@@ -16,16 +16,15 @@ Map-Related
 * [Multiple Levels](http://www.lexaloffle.com/bbs/?tid=2901)
 
 Collision
-* [1](http://www.lexaloffle.com/bbs/?tid=27803)
-* [2](http://www.lexaloffle.com/bbs/?tid=27572)
-* [3](http://www.lexaloffle.com/bbs/?tid=2334)
-* [4](http://www.lexaloffle.com/bbs/?tid=3842)
-* [5](http://www.lexaloffle.com/bbs/?tid=3510)
-* [6](https://github.com/clowerweb/Lib-Pico8/blob/master/collisions.lua)
-* [7](https://github.com/anthonyec/pico-8/blob/master/collision.p8)
-* [8](https://github.com/mattperrin/pico-8/blob/master/carts/collision.p8)
-* [9](https://github.com/mattperrin/pico-8/blob/master/carts/collision2.p8)
-* [10](https://github.com/cauli/PicoBox/blob/master/collisions.p8)
+* [Minimal](http://www.lexaloffle.com/bbs/?tid=2334)
+* [Missile](http://www.lexaloffle.com/bbs/?tid=27572)
+* [Simple](http://www.lexaloffle.com/bbs/?pid=20541#p20541)
+* [Simple & Fast](http://www.lexaloffle.com/bbs/?tid=3842)
+* [Pixel Perfect](http://www.lexaloffle.com/bbs/?tid=2179)
+* [Multiple Examples](https://github.com/clowerweb/Lib-Pico8/blob/master/collisions.lua)
+* [Complex](https://github.com/anthonyec/pico-8/blob/master/collision.p8)
+* [Walls](https://github.com/mattperrin/pico-8/blob/master/carts/collision.p8) & [2](https://github.com/mattperrin/pico-8/blob/master/carts/collision2.p8)
+* [Example Functions](https://github.com/cauli/PicoBox/blob/master/collisions.p8)
 
 Jumping / Physics
 * [1](http://www.lexaloffle.com/bbs/?tid=3981)
