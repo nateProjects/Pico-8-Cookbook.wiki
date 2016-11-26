@@ -5,11 +5,6 @@ Animate Sprite
 * [BBS Example](http://www.lexaloffle.com/bbs/?tid=3115&autoplay=1#pp)
 * [Github Example](https://github.com/clowerweb/Lib-Pico8/blob/master/animation.lua)
 
-Scale / Rotate Sprite
-* [1](http://www.lexaloffle.com/bbs/?tid=4039)
-* [2](http://www.lexaloffle.com/bbs/?tid=3401)
-* [3](http://www.lexaloffle.com/bbs/?tid=2059)
-
 Map-Related
 * [1](http://pico-8.wikia.com/wiki/Map)
 * [Flip](http://www.lexaloffle.com/bbs/?tid=3681)
@@ -27,9 +22,10 @@ Collision
 * [Example Functions](https://github.com/cauli/PicoBox/blob/master/collisions.p8)
 
 Jumping / Physics
-* [1](http://www.lexaloffle.com/bbs/?tid=3981)
-* [2](http://www.lexaloffle.com/bbs/?tid=3998)
-* [3](https://www.reddit.com/r/pico8/comments/4w6jwk/any_good_resources_for_2d_game_physics/)
+* [Mario-like](http://www.lexaloffle.com/bbs/?tid=3981)
+* [Basic Jump](http://www.lexaloffle.com/bbs/?tid=3998)
+* [Platform Physics](https://www.reddit.com/r/pico8/comments/4w6jwk/any_good_resources_for_2d_game_physics/)
+* [Sonic Guide](http://info.sonicretro.org/SPG:Jumping)
 
 Menus
 * [1](http://pico-8.wikia.com/wiki/Menuitem)
