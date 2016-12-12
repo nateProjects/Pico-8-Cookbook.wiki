@@ -16,6 +16,7 @@ Welcome to the pico-8-cookbook wiki!
 ### Collision
 * [Minimal](http://www.lexaloffle.com/bbs/?tid=2334)
 * [Missile](http://www.lexaloffle.com/bbs/?tid=27572)
+* [Lasers](http://www.lexaloffle.com/bbs/?tid=4035)
 * [Simple](http://www.lexaloffle.com/bbs/?pid=20541#p20541)
 * [Simple & Fast](http://www.lexaloffle.com/bbs/?tid=3842)
 * [Pixel Perfect](http://www.lexaloffle.com/bbs/?tid=2179)
@@ -43,6 +44,8 @@ Welcome to the pico-8-cookbook wiki!
 * [Arrays & Tables](http://blog.headchant.com/arrays-in-pico-8/)
 * [Print Text](https://github.com/clowerweb/Lib-Pico8/blob/master/print.lua)
 * [Timer](https://github.com/clowerweb/Lib-Pico8/blob/master/timers.lua)
+* [Colour Print Function](http://www.lexaloffle.com/bbs/?tid=2148)
+* [Sublime Editor Support](http://www.lexaloffle.com/bbs/?tid=3721)
 
 ### Sprite Sheets (see [Reddit Spritesheets](https://www.reddit.com/r/pico8/comments/3jhmni/spritesheets_and_tools_for_the_pico8_palette/))
 * [100 famous characters by Johan Vinet](https://twitter.com/johanvinet/status/635814153601597441)
@@ -54,6 +57,7 @@ Welcome to the pico-8-cookbook wiki!
 
 ### Web
 * [Basics](http://thenewstack.io/retro-game-pico-8-basics/)
+* [Introductory](https://tongullman.blogspot.jp/2016/10/pico-8-introductory-tutorial.html) & [Code](https://github.com/richardschembri-tongull/pico8IntroTutorial)
 * [Space Shooter](https://ztiromoritz.github.io/pico-8-shooter/)
 * [Misc](https://eev.ee/blog/2016/05/25/under-construction-our-pico-8-game/)
 * [Character Movement and Animation](https://geistpa.blogspot.com/p/character-movement-and-animation.html)
@@ -74,3 +78,10 @@ Welcome to the pico-8-cookbook wiki!
 * [RPG - LeviCole](https://github.com/levicole/pico-8-rpg-game-template)
 * [Splash Screen - Misato](https://github.com/misato/pico8-game-template)
 * [States - WStephenson](https://github.com/wstephenson/pico8-boilerplate)
+
+## Cheat Sheets
+
+* [Extensive Web-based](https://neko250.github.io/pico8-api/)
+* [Extended](http://www.lexaloffle.com/bbs/?tid=28207)
+* [Basic](https://drive.google.com/file/d/0B6LEdMVWXjvPWDJxcGVMRU9Ib2c/view)
+* [Printable](https://ztiromoritz.github.io/pico-8-spick/index_en.html)
